@@ -1,0 +1,36 @@
+{
+   "identity": "CharacterGeneratorSettings",
+   "version": "2.0.0",
+   "gender": "female",
+   "patterns": {
+      "body": "pLamia",  // This should match the filename of your Lamia sprite
+      "face": "p01",
+      "fronthair": "",
+      "rearhair": "",
+      "beard": "",
+      "ears": "",
+      "eyes": "p01",
+      "eyebrows": "p01",
+      "nose": "p01",
+      "mouth": "p01",
+      "facialmark": "",
+      "beastears": "",
+      "tail": "",
+      "wing": "",
+      "clothing": "",
+      "cloak": "",
+      "acca": "",
+      "accb": "",
+      "glasses": ""
+   },
+   "colors": {
+      "#F9C19D": 0,  // Adjust colors as needed
+      "#2C80CB": 0,
+      ...
+   },
+   "offsets": {
+      "face": {"x": 0, "y": 0},
+      "fronthair": {"x": 0, "y": 0},
+      ...
+   }
+}
